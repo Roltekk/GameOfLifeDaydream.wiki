@@ -98,6 +98,7 @@ git config --global alias.rh 'reset --hard HEAD'
 etc.
 
 List all current aliases
+
 git config --get-regexp '^alias\.'
 
 Ignore file permission changes:
