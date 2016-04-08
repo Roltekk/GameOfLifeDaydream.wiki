@@ -93,6 +93,7 @@ git config --global alias.hist 'log --pretty=format:"%h %ad | %s%d [%an]" --grap
 git config --global alias.type 'cat-file -t'
 git config --global alias.dump 'cat-file -p'
 git config --global alias.fall 'fetch --all'
+git config --global alias.rh 'reset --hard HEAD'
 ```
 etc.
 
@@ -102,5 +103,25 @@ git config --get-regexp '^alias\.'
 Ignore file permission changes:
 
 `git config core.fileMode false`
+
+---
+
+## Keeping clean
+
+Remove all your local branches which are remotely deleted:
+
+`$ git fetch -p`
+
+If you are on git 1.8.5+ you can set this automatically:
+
+`$ git config fetch.prune true`
+
+or
+
+`$ git config --global fetch.prune true`
+
+Prune loose objects older than date:
+
+`$ git gc --prune=now`
 
 ---
