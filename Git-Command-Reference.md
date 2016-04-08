@@ -99,7 +99,7 @@ etc.
 
 List all current aliases
 
-git config --get-regexp '^alias\.'
+`git config --get-regexp '^alias\.'`
 
 Ignore file permission changes:
 
