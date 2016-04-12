@@ -126,3 +126,21 @@ Prune loose objects older than date:
 `$ git gc --prune=now`
 
 ---
+
+## Managing single files
+
+You can force a checkout of a single file (clearing any changes) using by this command:
+
+`$ git checkout -- <file>`
+
+Note: the '--' is not required, but will to disambiguate branch names from filenames 
+
+Checking out a particular version of a file:
+```
+git checkout v1.2.3 -- file         # tag v1.2.3
+git checkout stable -- file         # stable branch
+git checkout origin/master -- file  # upstream master
+git checkout HEAD -- file           # the version from the most recent commit
+git checkout HEAD^ -- file          # the version before the most recent commit
+```
+---
