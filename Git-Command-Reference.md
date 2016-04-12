@@ -99,15 +99,16 @@ etc.
 
 List all current aliases
 
-`git config --get-regexp '^alias\.'`
+`$ git config --get-regexp '^alias\.'`
+
+Removing an alias
+`$ git config --global --unset <alias.something>`
 
 Ignore file permission changes:
 
-`git config core.fileMode false`
+`$ git config core.fileMode false`
 
----
-
-## Keeping clean
+---## Keeping clean
 
 Remove all your local branches which are remotely deleted:
 
@@ -126,7 +127,6 @@ Prune loose objects older than date:
 `$ git gc --prune=now`
 
 ---
-
 ## Managing single files
 
 You can force a checkout of a single file (clearing any changes) using by this command:
