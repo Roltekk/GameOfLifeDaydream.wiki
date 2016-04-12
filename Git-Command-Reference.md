@@ -93,7 +93,7 @@ git config --global alias.hist 'log --pretty=format:"%h %ad | %s%d [%an]" --grap
 git config --global alias.type 'cat-file -t'
 git config --global alias.dump 'cat-file -p'
 git config --global alias.fall 'fetch --all'
-git config --global alias.rh 'reset --hard HEAD'
+git config --global alias.rehe 'reset --hard HEAD'
 ```
 etc.
 
