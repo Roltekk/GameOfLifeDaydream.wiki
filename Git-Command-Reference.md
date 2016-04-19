@@ -108,7 +108,8 @@ Ignore file permission changes:
 
 `$ git config core.fileMode false`
 
----## Keeping clean
+---
+## Keeping clean
 
 Remove all your local branches which are remotely deleted:
 
