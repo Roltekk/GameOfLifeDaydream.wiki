@@ -1,7 +1,7 @@
-##General Git reference:
+## General Git reference:
 https://www.atlassian.com/git/
 
-##Branching
+## Branching
 [Reference (atlassian)](https://www.atlassian.com/git/tutorials/using-branches)
 
 List all of the branches in your repository (just for informational purposes).
@@ -25,7 +25,7 @@ Commit changes to the new branch and push to origin:
 `$ git push origin <branch name>`
 
 ---
-##Workflow to when ready to commit
+## Workflow to when ready to commit
 
 Temporarily stores your change:
 
