@@ -94,6 +94,8 @@ git config --global alias.type 'cat-file -t'
 git config --global alias.dump 'cat-file -p'
 git config --global alias.fall 'fetch --all'
 git config --global alias.rehe 'reset --hard HEAD'
+git config --global alias.subre 'submodule update --recursive --remote'
+
 ```
 etc.
 
